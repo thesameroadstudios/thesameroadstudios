@@ -1,7 +1,0 @@
-title: Leslie
-description: Website redesigns for solo business owners and small service-based businesses.
-baseurl: ""
-url: ""
-
-# Jekyll will use _layouts/default.html for every page below
-markdown: kramdown
