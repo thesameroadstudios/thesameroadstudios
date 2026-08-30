@@ -5,7 +5,9 @@ title: Home
 <section class="hero">
   <div class="container">
     <h1>A website that finally makes sense.</h1>
-    <p class="subhead">Website redesigns for solo business owners and small service-based businesses.</p>
+
+<h3>testing 123 </h3>
+    <p class="subhead">Website redesigns for small business owners.</p>
     <p class="lede">I'll help you turn your website into something that clearly communicates your business and makes it easier for the right customers to take action.</p>
     <a class="btn" href="{{ '/contact.html' | relative_url }}">Let's work together</a>
   </div>
