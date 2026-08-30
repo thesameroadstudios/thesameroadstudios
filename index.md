@@ -2,11 +2,12 @@
 layout: default
 title: Home
 ---
-
 <section class="hero">
   <div class="container">
     <h1>A website that finally makes sense.</h1>
-    <p class="subhead">Website redesigns for solo business owners and small service-based businesses.</p>
+
+<h3>testing 123 </h3>
+    <p class="subhead">Website redesigns for small business owners.</p>
     <p class="lede">I'll help you turn your website into something that clearly communicates your business and makes it easier for the right customers to take action.</p>
     <a class="btn" href="{{ '/contact.html' | relative_url }}">Let's work together</a>
   </div>
@@ -29,21 +30,24 @@ title: Home
     <p>I have a no fluff approach. My aim is to make sure your website says what needs to be said, and removes what doesn't. From there, I'll create a simple, captivating, and impactful website. No unnecessary bells and whistles &mdash; just a thoughtful transformation of what you already have.</p>
     <p>I work primarily on 3&ndash;5 page websites for businesses that know who they are and the value they bring, but need their website to catch up.</p>
 
-    <h3>I help you:</h3>
-    <div class="card-grid">
-      <div class="card">
-        <span class="step-label">Find the clarity</span>
-        <p>Figure out what your customers actually need to know, what's missing, and what's getting in the way.</p>
-      </div>
-      <div class="card">
-        <span class="step-label">Shape the story</span>
-        <p>Turn the complexity of your business into messaging and structure that people can actually understand.</p>
-      </div>
-      <div class="card">
-        <span class="step-label">Bring it to life</span>
-        <p>Design and build a polished, professional website that feels like your business and guides people toward working with you.</p>
-      </div>
-    </div>
+```
+<h3>I help you:</h3>
+<div class="card-grid">
+  <div class="card">
+    <span class="step-label">Find the clarity</span>
+    <p>Figure out what your customers actually need to know, what's missing, and what's getting in the way.</p>
+  </div>
+  <div class="card">
+    <span class="step-label">Shape the story</span>
+    <p>Turn the complexity of your business into messaging and structure that people can actually understand.</p>
+  </div>
+  <div class="card">
+    <span class="step-label">Bring it to life</span>
+    <p>Design and build a polished, professional website that feels like your business and guides people toward working with you.</p>
+  </div>
+</div>
+```
+
   </div>
 </section>
 
