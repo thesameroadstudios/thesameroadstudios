@@ -1,0 +1,40 @@
+backend:
+  name: git-gateway
+  branch: main
+
+# Turns on draft + preview before anything goes live
+publish_mode: editorial_workflow
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "pages"
+    label: "Pages"
+    files:
+      - name: "home"
+        label: "Home Page"
+        file: "index.md"
+        fields:
+          - { label: "Page Title", name: "title", widget: "string" }
+          - label: "Page Content"
+            name: "body"
+            widget: "markdown"
+
+      - name: "work"
+        label: "Work & Pricing Page"
+        file: "work.md"
+        fields:
+          - { label: "Page Title", name: "title", widget: "string" }
+          - label: "Page Content"
+            name: "body"
+            widget: "markdown"
+
+      - name: "contact"
+        label: "Contact Page"
+        file: "contact.md"
+        fields:
+          - { label: "Page Title", name: "title", widget: "string" }
+          - label: "Page Content"
+            name: "body"
+            widget: "markdown"
